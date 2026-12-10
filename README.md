@@ -1,6 +1,6 @@
 # axiomgate
 
-公理裁决门 · 不变量注册与裁决门内核 ｜元枢体系 YUANSHU
+公理裁决门 · 不变量注册与裁决门内核 ｜火斗云智AIOS
 
 先立公理（不变量）入册封印，后凡入门之主张皆对册裁决——门内只认已注册的公理，册外主张一律不放行，每次裁决在门簿留痕、哈希链防篡改。
 
@@ -63,10 +63,10 @@ MIT
 ---
 
 <p align="center">
-  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🌐 <a href="https://www.huodouai.com">火斗云智AIOS · 官网</a> ｜
   🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
