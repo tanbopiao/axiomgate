@@ -1,5 +1,6 @@
 # axiomgate
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 公理裁决门 · 不变量注册与裁决门内核 ｜火斗云智AIOS
 
 先立公理（不变量）入册封印，后凡入门之主张皆对册裁决——门内只认已注册的公理，册外主张一律不放行，每次裁决在门簿留痕、哈希链防篡改。
@@ -76,3 +77,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is axiomgate?**
+axiomgate (axiomgate) — 公理裁决门 · 不变量注册与裁决门内核 ｜火斗云智AIOS. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
